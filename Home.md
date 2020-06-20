@@ -88,8 +88,75 @@ Dashboard results
 
 <a name="rules"></a>
 ## List of quality rules
+| ID          | Quality Rule name                                                                                       | 
+| ------------|:--------------------------------------------------------------------------------------------------------|
+|1668104|NSL: Avoid accessing database from Control through db_things|
+|1668100|NSL: Avoid doing an Insert, Update or Delete without managing a transaction|
+|1668102|NSL: Avoid using things_db_insert/ update or delete without managing a transaction|
+|1668120|NSL: Avoid Artifacts with High Fan-In|
+|1668122|NSL: Avoid Artifacts with High Fan-out|
+|1668180|NSL: Avoid Artifacts with High Cyclomatic Complexity|
+|1668200|NSL: Prefer declaring local segment variables instead of allocating|
+|7810|Avoid Artifacts with a Complex SELECT Clause|
+|7828|Avoid Artifacts with High RAW SQL Complexity|
+|1668324|NSL: Avoid unreferenced Functions|
+|1668322|NSL: Avoid unreferenced global Variable|
+|1668326|NSL: Avoid unreferenced Instructions|
+|1668320|NSL: Avoid unreferenced local Variable|
+|1668442|NSL: Bitmap Naming convention|
+|1668360|NSL: Class Naming convention|
+|1668428|NSL: Constant Naming convention|
+|1668424|NSL: Function Naming convention|
+|1668430|NSL: Global Naming convention|
+|1668440|NSL: Icon Naming convention|
+|1668426|NSL: Instruction Naming convention|
+|1668386|NSL: Library Naming convention|
+|1668390|NSL: Menu Naming convention|
+|1668376|NSL: Method Definition Naming convention|
+|1668374|NSL: Method Naming convention|
+|1668438|NSL: Pointer Naming convention|
+|1668394|NSL: Process Model Naming convention|
+|1668432|NSL: Segment Naming convention|
+|1668436|NSL: Template Naming convention|
+|1668444|NSL: Text Naming convention|
+|1668382|NSL: TypeDef Naming convention|
+|1668388|NSL: Window Model Naming convention|
+|1668434|NSL: Window Naming convention|
+|7784|Avoid Artifacts with lines longer than X characters|
+|1668510|NSL: Avoid Artifact with a low comment/code ratio|
+|1668512|NSL: Function must have description|
+|1668516|NSL: Global variable must have description|
+|1668520|NSL: Instruction must have description|
+|1668514|NSL: Library must have description|
+|1668518|NSL: Window must have description|
+|1668530|NSL: Avoid using SQL queries inside a loop|
+|1668540|NSL: Avoid instantiations inside loops|
+|1668542|NSL: Avoid using hidden windows as memory area|
+|1668544|NSL: Avoid using shared memory mecanism|
+|7822|Avoid Artifacts with queries on more than 4 Tables|
+|1668560|NSL: Avoid using SQL_EXECSTR|
+|1668564|NSL: Prefer OPEN/CLOSETHECUSOR instead of OPEN/CLOSECURSOR|
+|1668562|NSL: Prefer SELECT INTO then FETCH instead of SELECT then FETCH INTO|
+|1668580|NSL: Avoid missing else in evaluate statements|
+|1668582|NSL: Avoid using files without including error management|
+|1668584|NSL: Avoid using SQL Statements without including error management|
+|1668586|NSL: Avoid using things_db API without including error management|
+|1668660|NSL: Avoid using Global Variables|
+|1668680|NSL: Never hiding Global Variables|
+|1668776|NSL: Avoid duplicated variable|
+|1668762|NSL: Avoid local variables that are not initialized|
+|1668774|NSL: Avoid Unexpected cast|
+|1668764|NSL: Avoid using pointer as part of an expression|
+|1668770|NSL: Never use Int as a pointer|
+|1668778|NSL: New and Dispose must be in the same scope/area|
+|1668760|NSL: Prefer declaring typed POINTER|
+|1668744|NSL: Avoid using external APIs|
+|1668740|NSL: Avoid using MOV|
+|1668742|NSL: Never use FILL without SIZEOF|
+|1668880|NSL: Avoid large Events - too many Lines of Code|
+|1668882|NSL: Avoid large Functions, Instructions - too many Lines of Code|
+|1668884|NSL: Avoid large Methods - too many Lines of Code|
 
-table TOBE
 
 <a name="KnownIssues"></a>
 # Known issues
