@@ -14,6 +14,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
+   - [List of object types](#objects)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
