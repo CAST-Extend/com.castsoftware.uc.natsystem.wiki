@@ -47,11 +47,15 @@ Oracle and CSS.
 # Supported NatStar and NS-DK versions
 | NatStar or NS-DK Version   | Supported   | Comment             |
 | ---------------------      | ----------- |  ------------------ |
+| NatStar & NS-DK 10.0       | Not tested  |                     |
+| NatStar & NS-DK 9.0        | Not tested  |                     |
+| NatStar & NS-DK 8.0        | Not tested  |                     |
+| NatStar & NS-DK 7.00       | Yes         |                     |
+| NatStar & NS-DK 6.00       | Yes         |                     |
 | NS-DK 5.2.1 (5.0 SP2)      | Yes         |                     |
 | NS-DK 3.02                 | Yes         |                     |
 | NS-DK 1.60                 | Yes         |                     |
-| NatStar  8.00              | Not tested  |                     |
-| NatStar  7.00              | Yes         |                     |
+| NS-DK 1.53                 | Yes         |                     |
 
 <a name="Configuration"></a>
 # Configuration instructions
