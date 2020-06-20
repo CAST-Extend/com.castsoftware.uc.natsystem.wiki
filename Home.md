@@ -84,6 +84,8 @@ As for any analysis, the following checks must be performed in order to ensure c
 # What results can you expect?
 
 Enlighten Graphical View
+![Sample NSL Graphical View in Enlighten](https://github.com/CAST-Extend/com.castsoftware.uc.natsystem/blob/master/NSL%20custom%20objects%20GV.png)
+
 Dashboard results
 
 <a name="objects"></a>
