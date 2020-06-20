@@ -8,6 +8,7 @@ The extension is published under GNU LGPL v3 open source license
 - [In what situation should you install this extension?](#situation)
 - [CAST AIP versions compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
+- [Supported NatStar and NS-DK versions](#SupportedNSL)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
@@ -22,7 +23,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides all tools (extractor, processor, UA Profile, UI configuration and custom quality model) for **Nat System languages Natstar and NS-DK**.   
+This extension provides all tools (extractor, processor, UA Profile, UI configuration and custom quality model) for **Nat System's languages NatStar and NS-DK**.   
 
 
 <a name="situation"></a>
@@ -42,6 +43,15 @@ Release 2.0.0 and above are compatible with **all AIP versions from 7.3.2** and 
 
 Oracle and CSS.   
 
+<a name="SupportedNSL"></a>
+# Supported NatStar and NS-DK versions
+| NatStar or NS-DK Version   | Supported   | Comment             |
+| ---------------------      | ----------- |  ------------------ |
+| NS-DK 5.2.1 (5.0 SP2)      | Yes         |                     |
+| NS-DK 3.02                 | Yes         |                     |
+| NS-DK 1.60                 | Yes         |                     |
+| NatStar  8.00              | Not tested  |                     |
+| NatStar  7.00              | Yes         |                     |
 
 <a name="Configuration"></a>
 # Configuration instructions
@@ -249,7 +259,7 @@ Dashboard results
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- none   
+- limited quality model:  62 custom rules, and 4 standard quality rules
 
 
 <a name="RNs"></a>
