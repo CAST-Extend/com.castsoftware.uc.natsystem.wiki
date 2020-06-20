@@ -106,14 +106,18 @@ table TOBE
 ## Release Notes
 
 ## Version V0.6 Release Notes
-* First release  
+* First release in 2011 for AIP 7.0.9 - Oracle
 
 ## Version 0.9.1 Release Notes
-* Private release, AIP 7.0.x
+* Private release, AIP 7.0.x - Oracle
+
+## Version 0.9.2 Release Notes
+* Public release, AIP 7.0.x - Oracle
 
 ## Version 1.9.1x Release Notes
-* Repackaging as Nuget extension
-* Private releases, AIP 8.3.x - tests KO
+* Repackaging as Nuget extension in 2019
+* Migration to CSS
+* Private releases, AIP 8.3.x - tests KO (need UA profile changes for .src parsing (UA inside UI).
 
 ## Version 2.0.0 Release Notes
 * Migration to AIP 8.3.x
