@@ -28,7 +28,7 @@ This extension provides all tools (extractor, processor, UA Profile, UI configur
 
 <a name="situation"></a>
 # In what situation should you install this extension?    
-* When your application uses NS-DK or Natstar languages.       
+* When your application uses **NCL (**N**at System’s **C**ommand **L**anguage)** and built by **NS-DK** or **Natstar** IDEs.       
   
 
 <a name="AIPcompatibility"></a>
