@@ -76,15 +76,36 @@ COPY IMAGE1
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Run the extractor.
-Run the preprocessor
-Deliver source code
+### Source code delivery instructions  
+
+#### Participating Database   
+For the database part, follow the instructions found in SQL Analyzer documentation.   
+It expects .sql files containing the DDL instructions (CREATE TABLE, ...) in order to create the database objects.   
+
+#### NS-DK   
+Provides all the source files of the application. The usual extensions are :
+
+*.scr (Windows)    
+*.ncl (Librairies)    
+*.seg (Segments)    
+*.const (Constantes)   
+...
+
+#### NatStar
+Export the workspace using the NatStar development environment.   
+The export must be complete in order to be imported in another environment.   
+To insure the export is complete, create a new workspace, import the export, and verify the full application is present.    
+
+### Source code preparation   
+Provide the DDL in the form of .sql source files (Database)   
+Run the preprocessor (NS-DK)   
+Run the extractor (Natstar)   
+Deliver resulting source code in CAST MS.    
 
 <a name="Analysis"></a>
 ## Analysis processing
 
 Normal process 
-
 
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
