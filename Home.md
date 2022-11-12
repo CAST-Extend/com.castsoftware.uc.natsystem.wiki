@@ -8,7 +8,7 @@ The extension is published under GNU LGPL v3 open source license
 - [In what situation should you install this extension?](#situation)
 - [CAST AIP versions compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
-- [Supported NatStar and NS-DK versions](#SupportedNSL)
+- [Supported Natstar and NS-DK versions](#SupportedNSL)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
@@ -23,7 +23,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides all tools (extractor, processor, UA Profile, UI configuration and custom quality model) for **Nat System's languages NatStar and NS-DK**.   
+This extension provides all tools (extractor, processor, UA Profile, UI configuration and custom quality model) for **Nat System's language NSL and IDEs Natstar and NS-DK**.   
 
 
 <a name="situation"></a>
@@ -44,14 +44,14 @@ Release 2.0.0 and above are compatible with **all AIP versions from 7.3.2** and 
 Oracle and CSS.   
 
 <a name="SupportedNSL"></a>
-# Supported NatStar and NS-DK versions
-| NatStar or NS-DK Version   | Supported   | Comment             |
+# Supported Natstar and NS-DK versions
+| Natstar or NS-DK Version   | Supported   | Comment             |
 | ---------------------      | ----------- |  ------------------ |
-| NatStar & NS-DK 11.0       | Not tested  |                     |
-| NatStar & NS-DK 10.0       | Not tested  |                     |
-| NatStar & NS-DK 8.0        | Not tested  |                     |
-| NatStar & NS-DK 7.00       | Yes         |                     |
-| NatStar & NS-DK 6.00       | Yes         |                     |
+| Natstar & NS-DK 11.0       | Not tested  | Natstar extractor likely KO |
+| Natstar & NS-DK 10.0       | Not tested  | Natstar extractor likely KO |
+| Natstar & NS-DK 8.0        | Not tested  | Natstar extractor likely KO |
+| Natstar & NS-DK 7.00       | Yes         |                     |
+| Natstar & NS-DK 6.00       | Yes         |                     |
 | NS-DK 5.2.1 (5.0 SP2)      | Yes         |                     |
 | NS-DK 3.02                 | Yes         |                     |
 | NS-DK 1.60                 | Yes         |                     |
@@ -91,8 +91,8 @@ Provides all the source files of the application. The usual extensions are :
 *.const (Constantes)   
 ...
 
-#### NatStar
-Export the workspace using the NatStar development environment.   
+#### Natstar
+Export the workspace using the Natstar development environment.   
 The export must be complete in order to be imported in another environment.   
 To insure the export is complete, create a new workspace, import the export, and verify the full application is present.    
 
