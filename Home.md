@@ -47,6 +47,7 @@ Oracle and CSS.
 # Supported Natstar and NS-DK versions
 | Natstar or NS-DK Version   | Supported   | Comment             |
 | ---------------------      | ----------- |  ------------------ |
+| Natstar & NS-DK 12.0       | Not tested  | Natstar extractor likely KO |
 | Natstar & NS-DK 11.0       | Not tested  | Natstar extractor likely KO |
 | Natstar & NS-DK 10.0       | Not tested  | Natstar extractor likely KO |
 | Natstar & NS-DK 8.0        | Not tested  | Natstar extractor likely KO |
