@@ -303,9 +303,15 @@ Dashboard results
 ## Version 1.9.1x Release Notes
 * Repackaging as Nuget extension in 2019
 * Migration to CSS
-* Private releases, AIP 8.3.x - tests KO (need UA profile changes for .src parsing (UA inside UI).
+* Private releases, AIP 8.3.x - tests Nastar KO (need UA profile changes for .src parsing (UA inside UI).
+* Test for NS-DK seems OK
 
-## Version 2.0.0 Release Notes
-* Migration to AIP 8.3.x
+## Version 1.9.13 Release Notes
+* Automatic installation of metric tree fixed (only the scoped import was working in previous release, not the DDD in MNGT)   
+* This release should provide a first support for NS-DK applications.   
+
+## Version 2.0.0 Release Notes (future)   
+* Fixing metric tree warnings for missing parameters : WIP   
+* Fixing Natstar UI job error (.src parsing) : WIP   
 
    
