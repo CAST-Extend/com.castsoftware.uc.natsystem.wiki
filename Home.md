@@ -98,7 +98,7 @@ The export must be complete in order to be imported in another environment.
 To insure the export is complete, create a new workspace, import the export, and verify the full application is present.    
 
 ### Source code preparation pre-requisites
-The preprocessor is written in Java and delivered as a Launch4j executable. It requires JRE 1.6.x installed on your workstation.   
+The preprocessor is written in Java and delivered as a Launch4j executable. Launch4j is a cross-platform tool for wrapping Java applications distributed as jars in lightweight Windows native executables. It requires JRE 1.6.x installed on your workstation.   
 JRE 1.8.x is not recognized, so JRE/JDK 1.6.x must be installed to have `TOOLS_for_NSDK\Utils\UParser\bin\CAST-UParser.exe` start properly.  
   
 ### Source code preparation - phase 1     
