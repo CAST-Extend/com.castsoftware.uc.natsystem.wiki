@@ -35,8 +35,8 @@ This extension provides all tools (extractor, processor, UA Profile, UI configur
 # CAST AIP versions compatibility
 
 Releases 0.6 to 0.9.1 are compatible with **AIP versions 6.3 to 7.0.x.**    
-They are **_not compatible_** with AIP versions above 7.0.x.    
-Release 2.0.0 and above are compatible with **all AIP versions from 7.3.2** and above.    
+They are **_not compatible_** with AIP versions above 7.0.x.   
+Releases 1.9.xx are candidate builds for **all AIP versions from 7.3.2** and above, including 8.3.x.   
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -97,23 +97,48 @@ Export the workspace using the Natstar development environment.
 The export must be complete in order to be imported in another environment.   
 To insure the export is complete, create a new workspace, import the export, and verify the full application is present.    
 
-### Source code preparation   
-Provide the DDL in the form of .sql source files (Database)   
-Run the preprocessor (NS-DK)   
-Run the extractor (Natstar)   
-Deliver resulting source code in CAST MS.    
+### Source code preparation pre-requisites
+The preprocessor is written in Java and delivered as a Launch4j executable. It requires JRE 1.6.x installed on your workstation.   
+JRE 1.8.x is not recognized, so JRE/JDK 1.6.x must be installed to have `TOOLS_for_NSDK\Utils\UParser\bin\CAST-UParser.exe` start properly.  
+  
+### Source code preparation - phase 1     
+Provide the DDL (Database) in the form of .sql source files   
+Run the preprocessor (NS-DK)   it will generate a set of .uax (and .src) files, for Universal Importer   
+Run the extractor (Natstar)    it will generate a set of .uax (and .src) files, for Universal Importer   
+Deliver resulting source code in CAST MS. 
+Please note, `Console does not yet support Universal Importer` as of dec 2023. See limitations at [Console doc](https://doc.castsoftware.com/display/AIPCONSOLE/Current+constraints+and+limitations#Currentconstraintsandlimitations-Consoledoesnotsupportalltechnologiesalreadysupportedbylegacydeployments)     
+
+### Checks to be performed upon preprocessing  
+The following logs must checked against any XXX or YYY. ...
+* NSDK-parsing-def-ncl.log  
+* NSDK-parsing-def-scr.log  
+* NSL-parsing-def-main.log  
+* NSL-parsing-def-struct.log  
+* NSL-parsing-projectlink.log  
+* NSL-parsing-replace-src.log  
+
+### Source code preparation - phase 2
+Run the postprocessor `XXXXXXXXX.bat`in order to generate the .uaxdirectory file.        
+
+### Analysis configuration - UI job creation
+Deliver the source code.
+The SQL UA job will be created automatically.
+Create the Universal Importer job manually, pointing to the `.uaxdirectory file location.`
+Add the project type : `XXXXXX`.   
+Create a manually dependency between client code (UI Analysis unit) and SQL (Analysis Unit).   
+
+### Source code preparation - phase 2
 
 <a name="Analysis"></a>
 ## Analysis processing
 
-Normal process 
 
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the log described below:     
-**Universal Analyzer log**     
+**Universal Importer log**     
 
 
 <a name="expect"></a>
@@ -123,6 +148,8 @@ Enlighten Graphical View
 ![Sample NSL Graphical View in Enlighten](https://github.com/CAST-Extend/com.castsoftware.uc.natsystem/blob/master/NSL%20custom%20objects%20GV.png)
 
 Dashboard results
+
+<< INSERT here a screen-shot of Dashboard test application main page>>
 
 <a name="objects"></a>
 ## List of custom objects
