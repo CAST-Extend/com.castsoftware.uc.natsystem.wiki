@@ -124,8 +124,8 @@ Run the postprocessor `XXXXXXXXX.bat`in order to generate the .uaxdirectory file
 Deliver the source code.
 The SQL UA job will be created automatically.
 Create the Universal Importer job manually, pointing to the `.uaxdirectory file location.`
-Add the project type : `XXXXXX`.   
-Create a manually dependency between client code (UI Analysis unit) and SQL (Analysis Unit).   
+Add the project type : `NSLProject`.   
+Create a manual (user-defined) dependency between client code (source = UI Analysis Unit) and SQL (target = SQL Analysis Unit).   
 
 ### Source code preparation - phase 2
 
