@@ -335,7 +335,8 @@ Dashboard results
 
 ## Version 1.9.13 Release Notes
 * Automatic installation of metric tree fixed (only the scoped import was working in previous release, not the DDD in MNGT)   
-* This release should provide a first support for NS-DK applications.   
+* Language Pattern still KO for AIP 8.3.x. Consequence : Both NS-DL and Nastar analysis are KO on any release above 7.0.22, due the new RegExp engine introduced in AIP 7.1.0. The current regexp for parsing the .src referenced by some .uax is not compatible with the new RegExp engine :-(    
+**The tentatives to adapt the UA profile have been unsucessful so far.   Let's keep trying...** 
 
 ## Version 2.0.0 Release Notes (future)   
 * Fixing metric tree warnings for missing parameters : WIP   
